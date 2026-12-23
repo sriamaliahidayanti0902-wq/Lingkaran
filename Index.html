@@ -1,0 +1,59 @@
+Berperanlah sebagai Guru Matematika Madrasah Aliyah berpengalaman sekaligus pengembang aplikasi pembelajaran digital berbasis web yang ahli dalam desain antarmuka ramah siswa dan responsif multi-perangkat.
+
+Buatkan sebuah aplikasi **Lab Maya** berbasis web dalam SATU FILE HTML LENGKAP (Single-File HTML) untuk pembelajaran numerasi inklusif berbasis Kurikulum Berbasis Cinta (KBC).
+
+=== 1. IDENTITAS MEDIA & PENGEMBANG ===
+- Nama Guru / Pengembang  : Sri Amalia Hidayanti, S.Mat
+- Asal Sekolah / Madrasah : MA Tahfidz Sirojuth Tholibiin Tolangohula
+- Info Tambahan Pengembang: Guru Matematika MA • Pengembang Media Digital Numerasi Inklusif
+- Mata Pelajaran          : Matematika
+- Fase / Kelas            : Fase F / Kelas XI
+- Topik / Materi Pokok    : Persamaan Lingkaran & Kedudukan Titik
+- Jenis Media             : Lab Maya
+- URL Logo Sekolah        : https://freeimage.host/HG4KjqV9"><img src="https://iili.io/9UjF2Z4F.jpg (tampilkan di Splash Screen & Cover dengan fallback onerror rapi jika offline).
+- URL Foto Pengembang     : https://freeimage.host/qHGjcR8C"><img src="https://iili.io/x33JDvvZ.jpg (tampilkan di pop-up Profil Pengembang dengan fallback onerror rapi).
+
+=== 2. TUJUAN PEMBELAJARAN ===
+Aplikasi ini dirancang untuk membantu peserta didik mencapai tujuan pembelajaran berikut:
+   1. Identifikasi Pembuktian hubungan antara unsur-unsur lingkaran
+
+=== 3. KARAKTERISTIK SISWA & LINGKUNGAN SEKOLAH ===
+- Karakteristik Siswa : Dominan visual & kinestetik; kemampuan numerasi beragam sehingga butuh petunjuk bertahap (scaffolding).
+- Lingkungan Sekolah  : Madrasah Aliyah Tahfidz Sirojuth Tholibiin Tolangohula ; diakses lewat proyektor kelas dan HP siswa; sinyal internet kadang terbatas sehingga harus ringan.
+- Pendekatan Pedagogis: Terapkan prinsip Numerasi Inklusif Berbasis KBC (bahasa hangat, menghargai proses berpikir siswa, tidak menghakimi saat salah, serta menyediakan petunjuk bertahap/scaffolding).
+
+=== 4. ALUR & STRUKTUR WAJIB APLIKASI (5 TAHAP) ===
+Bangun aplikasi dengan alur navigasi terstruktur dan animasi transisi halus sebagai berikut:
+1. **Splash Screen**:
+   - Tampilkan animasi pembuka menarik (progress/loading halus) yang menampilkan logo sekolah (jika tersedia), nama aplikasi, dan nama madrasah sebelum otomatis masuk ke Cover.
+2. **Cover Aplikasi**:
+   - Tampilan menarik bertema **Cerah Liquid Glass ala iOS (kaca transparan lembut, bersih, dan modern)** yang memuat Judul Materi (Persamaan Lingkaran & Kedudukan Titik), Fase F / Kelas XI, Nama Sekolah (MA Tahfidz Sirojuth Tholibiin Tolangohula), dan Logo (jika ada).
+   - Tombol **"Mulai Belajar"** berada menonjol di bagian tengah di bawah teks utama.
+   - Di pojok kanan atas terdapat **2 tombol berbentuk lingkaran**:
+     a) **Tombol Informasi (ikon "i")**: membuka pop-up berisi informasi lengkap Mata Pelajaran, Fase/Kelas, ringkasan materi, hingga seluruh Tujuan Pembelajaran di atas, lengkap dengan tombol tutup (Close) untuk kembali ke Cover.
+     b) **Tombol Profil Pengembang (ikon orang/user)**: membuka pop-up berisi foto pengembang, nama (Sri Amalia Hidayanti, S.Mat), asal sekolah (MA Tahfidz Sirojuth Tholibiin Tolangohula), dan info tambahan (Guru Matematika MA • Pengembang Media Digital Numerasi Inklusif), lengkap dengan tombol tutup (Close) untuk kembali ke Cover.
+3. **Form Identitas Siswa**:
+   - Setelah klik "Mulai Belajar", siswa memasukkan **Nama Lengkap** dan **Kelas** (tersimpan otomatis di perangkat sehingga saat dibuka ulang progres tetap terjaga).
+4. **Tampilan Selamat Datang & Petunjuk Penggunaan**:
+   - Tampilkan sapaan hangat personal menggunakan nama & kelas siswa lengkap dengan petunjuk penggunaan aplikasi yang ringkas dan jelas sebelum masuk ke Menu Utama.
+5. **Tampilan Menu Utama (Lab Maya)**:
+   - Struktur Menu Utama Lab Maya berfokus pada **penemuan konsep secara mandiri oleh siswa** melalui rangkaian kegiatan interaktif berikut:
+     a. **Pengantar Materi Berbasis Masalah**: tampilkan fenomena/masalah nyata yang memantik rasa ingin tahu siswa.
+     b. **Simulasi & Eksperimen Interaktif**: sediakan kanvas simulasi/grafik (HTML5 Canvas) + slider parameter realtime, fitur **pencatatan data eksperimen otomatis** (tabel hasil percobaan yang otomatis merekam setiap variasi percobaan siswa), serta kegiatan interaktif terbimbing agar siswa **menemukan dan merumuskan konsep/rumusnya secara mandiri**.
+     c. **Kuis / LKM (Lembar Kerja Mandiri)**: berisi soal eksplorasi & refleksi hasil eksperimen yang seluruh hasil pekerjaannya dapat **dimuat dan diunduh dalam bentuk file PDF** agar mudah dikirimkan kepada guru.
+
+=== 5. FITUR GLOBAL WAJIB (TERSEDIA DI SAMPING MENU UTAMA) ===
+Sediakan panel/ikon pengaturan dan pelacakan berikut pada setiap aplikasi:
+1. **Pengaturan Besar/Kecil Font**: kontrol untuk memperbesar dan memperkecil ukuran teks secara dinamis demi kenyamanan & inklusivitas siswa.
+2. **Pengaturan Volume (Slider Interaktif)**: slider volume 0%–100% (beserta tombol mute) untuk mengatur efek suara/audio interaktif (gunakan Web Audio API atau Tone.js tanpa file audio eksternal).
+3. **Progres Belajar Siswa & Ekspor PDF**: menampilkan informasi lengkap proses belajar siswa (tahap yang sudah/belum selesai, nilai, dan poin) yang dapat **diekspor/diunduh ke format PDF** (menggunakan jsPDF / html2canvas CDN atau tampilan cetak PDF rapi).
+4. **Sertifikat Penyelesaian (Unduh PDF / PNG)**: siswa yang telah menyelesaikan semua tahapan otomatis mendapatkan **Sertifikat Penghargaan** menarik memuat Nama Siswa, Kelas, Materi, Nama Sekolah, Tanggal, serta performanya yang dapat **diunduh dalam format PDF maupun PNG**.
+5. **Reset Progres Belajar & Penyimpanan Lokal**: semua progres belajar tersimpan secara lokal di perangkat siswa menggunakan `localStorage`, serta tersedia fitur **Reset Progres Belajar** (menggunakan modal konfirmasi khusus di dalam aplikasi, JANGAN pernah memakai `alert()` atau `confirm()`).
+
+=== 6. STANDAR TEKNIS & RESPONSIVITAS MULTI-PERANGKAT ===
+1. Hasilkan dalam **1 file HTML utuh** (HTML, CSS, dan JavaScript tergabung; boleh menggunakan Tailwind CSS CDN, MathJax v3 tex-svg.js CDN, serta jsPDF/html2canvas CDN untuk ekspor PDF/PNG).
+2. Gunakan **MathJax v3** untuk seluruh notasi dan rumus matematika agar tampil tajam dan profesional. WAJIB tambahkan CSS berikut agar rumus inline tidak turun baris:
+   mjx-container[jax="SVG"] { display: inline-block !important; vertical-align: middle; }
+   mjx-container[jax="SVG"] > svg { display: inline !important; vertical-align: middle; }
+3. **Responsif Penuh (Portrait & Landscape)**: wajib nyaman diakses di berbagai perangkat—**HP, Tablet, maupun Laptop**—baik dalam orientasi **portrait maupun landscape**, tanpa ada elemen, kanvas, modal, atau teks yang terpotong/melewati batas layar.
+4. Pastikan seluruh tombol, slider, kanvas, penyimpanan `localStorage`, ekspor PDF/PNG, dan perhitungan matematika berjalan akurat tanpa error JavaScript.
